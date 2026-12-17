@@ -1,2 +1,0 @@
-# egesirlakoglu.github.io
-Website
